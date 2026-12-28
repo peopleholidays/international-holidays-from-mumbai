@@ -4,6 +4,8 @@
 
 Pick one activity everyone looks forward to each day. Give the family a clear meeting place after any separate outings. Check who will accompany children and how each group will get back.
 
+Before choosing a destination, ask each person for one thing they would love to do and one thing they would find tiring. Our [guide to choosing a destination for the whole family](https://peopleholidaysmumbai.blogspot.com/2026/06/how-do-you-choose-the-perfect-destination-for-every-family-member.html) can help you compare the answers before you book.
+
 ### A sample day with grandparents, parents and children
 
 | Time | Shared plan | Flexible option |
