@@ -2,7 +2,20 @@
 
 ### Customised International Tours by People Holidays in Mulund West Mumbai
 
-People Holidays plans customised international holidays from Mumbai. We are a premium luxury travel consultancy and travel agency in Mulund West Mumbai near Mulund Railway Station. We have been in travel since 2000. Every trip is designed around your dates and interests and the people travelling.
+People Holidays plans customised international holidays from Mumbai. We are a premium luxury travel consultancy and travel agency in Mulund West Mumbai near Mulund Railway Station. We have been in travel since 2000. We tailor private holidays to your dates and interests. Fixed departure tours follow a set schedule.
+
+## International travel guides
+
+Start with the decision you need to make. Each guide includes a comparison or a checklist you can use when requesting a quotation.
+
+| Service | What you can do with the guide |
+|---|---|
+| [Family holiday packages](guides/family-holiday-packages.md) | Choose a route around school holidays and room needs |
+| [Fixed departure tours](guides/fixed-departure-tours.md) | Check departure status, joining points and total costs |
+| [Visa assistance](guides/visa-assistance.md) | Organise a document review for each traveller |
+| [Travel insurance](guides/travel-insurance.md) | Compare policy terms and record the insurer’s written answers |
+| [Solo travel](guides/solo-travel.md) | Compare private and shared options for one traveller |
+| [Multigenerational family holidays](guides/multigenerational-family-holidays.md) | Plan a day for grandparents, parents and children |
 
 ## International destinations we plan
 

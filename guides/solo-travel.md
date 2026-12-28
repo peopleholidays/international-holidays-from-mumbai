@@ -1,0 +1,28 @@
+# Solo travel
+
+## What will the trip cost for one person?
+
+Request the total for **one adult in one room**. A tour price based on two people sharing can leave important questions unanswered.
+
+| Arrangement | Ask for a written answer |
+|---|---|
+| Independent itinerary | Which transfers are private, and which sightseeing activities need a minimum number of guests? |
+| Small group departure | Is a room for one guaranteed? What is the single supplement for the whole trip? |
+| Room sharing | Is sharing optional, and what happens to the price if no match is available? |
+| Free evening | How will I get back to the hotel after the last included activity? |
+
+### Plan the first evening
+
+Imagine landing after dinner in a city you have never visited. Before choosing the hotel, check the pickup point, how to identify the driver, reception hours and what happens if your flight is delayed. Save a backup contact privately.
+
+For solo women travellers who prefer a particular room, driver or group arrangement, ask which requests the provider can confirm in writing.
+
+### Compare like for like
+
+Add the room, airport transfers, transport between cities, activities and meals you expect to buy separately. If a group departure includes a transfer only at a specific time, include a separate transfer in the comparison when your flight falls outside that window.
+
+---
+
+[Enquire about a customised solo trip](https://www.peopleholidays.in/services/solo-trips) · [Fixed departure tours](fixed-departure-tours.md)
+
+[People Holidays · International holidays](../README.md)
