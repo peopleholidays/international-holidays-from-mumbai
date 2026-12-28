@@ -10,8 +10,8 @@ Start with the decision you need to make. Each guide includes a comparison or a 
 
 | Service | What you can do with the guide |
 |---|---|
-| [Family holiday packages](guides/family-holiday-packages.md) | Choose a route around school holidays and room needs |
-| [Fixed departure tours](guides/fixed-departure-tours.md) | Check departure status, joining points and total costs |
+| [Family holiday packages](guides/family-holiday-packages.md) | Compare sample routes, family room options and school holiday dates |
+| [Guaranteed international departures for 2027](guides/fixed-departure-tours.md) | Find dates by month and compare joining points and total costs |
 | [Visa assistance](guides/visa-assistance.md) | Organise a document review for each traveller |
 | [Travel insurance](guides/travel-insurance.md) | Compare policy terms and record the insurer’s written answers |
 | [Solo travel](guides/solo-travel.md) | Compare private and shared options for one traveller |

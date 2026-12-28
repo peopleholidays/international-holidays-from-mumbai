@@ -1,30 +1,46 @@
-# Family holiday packages
+# Family holiday packages from Mumbai for India and international trips
 
-## How do we choose a family holiday that fits a school break?
+For a school holiday, start with the day everyone must be back in Mumbai. Work backwards from that date and keep a little time at home before school reopens. A seven-night trip with an evening arrival and a morning flight home gives you six full days between flights.
 
-Count usable days first. On a seven-night trip with an evening arrival and a morning flight home, you have six full days between flights. A hotel change uses part of one of them.
+## Which holiday fits our school break?
 
-### Compare two versions of the same holiday
+These are planning examples for a family of four. Choose according to the time your family wants to spend together and how often you want to change hotels.
 
-| Plan | Best reason to choose it | Question to settle |
+| Time away | Example route | What to check before deciding |
 |---|---|---|
-| Seven nights in one hotel | Keep a familiar base and leave afternoons free. | How long is the return journey from each day trip? |
-| Four nights plus three nights | Stay closer to a second cluster of activities. | Can we leave our bags before the next room is ready? |
+| 4 nights in India | One hotel in Goa, with a beach morning and a day out | How far are the places you want to visit from the hotel? |
+| 5 nights abroad | One hotel in Singapore, with an easy day between two main attractions | Which tickets need timed entry, and can a parent take a child back for a rest? |
+| 7 nights in India | 2 nights in Kochi, 3 in Munnar and 2 in Kumarakom | Would the family enjoy the drives, or would two bases work better? |
+| 7 nights in Europe | 3 nights in Paris and 4 in Switzerland | How much of the changeover day will be spent travelling with luggage? |
 
-For two adults and two children, request the price for the children’s ages **on the travel dates**. Ask the hotel to confirm the actual beds. A room that accepts four guests may have only one double bed and a sofa bed.
+Check the flight times against the itinerary. A late arrival can turn a hotel night into little more than a place to sleep.
 
-### Copy this family checklist
+## Private family trip or guaranteed group departure?
 
-- [ ] Latest return date before school reopens and preferred flight times
-- [ ] One activity each child would choose and a rainy-day alternative
-- [ ] Room arrangement, breakfast charges and any extra beds
-- [ ] Child seats or space for a folding stroller on transfers
-- [ ] Total for the whole family, including tickets and local transport
+A private itinerary can work well if your children need a midday break or your parents prefer a later start. Ask for one shared morning outing, an optional afternoon visit and a way back to the hotel for anyone who wants to finish early.
 
-If the route looks busy, remove one overnight stop and compare the time saved with the extra driving from your base.
+If the family can follow a common schedule, compare the [2027 international group departure dates](fixed-departure-tours.md) with your school calendar. For instance, Majestic Paris & Switzerland lists 7, 17 and 28 May 2027. Your flight from Mumbai may leave the day before the group meets in Paris. Check both before booking.
 
----
+## What will a family of four actually pay?
 
-[Family holidays in India and abroad](https://www.peopleholidays.in/categories/family) · [Multigenerational family holidays](multigenerational-family-holidays.md)
+Ask for one total for the family using the children's ages **on the travel dates**. Compare the same travel dates and meal arrangements in both offers.
 
-[People Holidays · International holidays](../README.md)
+| Check | One family room | Two rooms |
+|---|---|---|
+| Sleeping arrangements | Ask for the size and number of beds, including any sofa bed. | Confirm if the rooms connect internally or are simply nearby. |
+| Breakfast and half board | Check which meals the children's rate includes. | Ask whether the room price changes if one adult stays in each room. |
+| Transport | Check the space for four travellers, bags and a stroller. | Confirm whether the transfer is priced per vehicle or per room. |
+
+Add flights, checked bags, transfers, entry tickets, extra beds and meals where excluded. For overseas travel, include any separate visa and insurance costs.
+
+## What if we need vegetarian or Jain meals?
+
+Tell the planner which ingredients to avoid and which meals you need covered. For a full day at a theme park or on the road, confirm where you can eat before buying timed tickets. Ask about a backup if the group restaurant cannot meet your requirements.
+
+## A family enquiry you can copy
+
+> We are two adults and two children aged 6 and 11, travelling from Mumbai for seven nights in May. We want a maximum of two hotels, vegetarian meals and one free afternoon. Please compare a private itinerary with a group departure for the same week and show the total family cost.
+
+Replace the example with your own dates, ages and budget. Send the details privately through [People Holidays’ family holiday page](https://www.peopleholidays.in/categories/family).
+
+[Travelling with grandparents](multigenerational-family-holidays.md) · [International holidays from Mumbai](../README.md)

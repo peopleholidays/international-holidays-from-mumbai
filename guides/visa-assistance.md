@@ -1,4 +1,4 @@
-# Visa assistance
+# Visa assistance for international holidays from Mumbai
 
 ## What should I prepare for a visa planning call?
 
@@ -23,6 +23,26 @@ If the family leaves Mumbai and a relative joins them in Europe from another cou
 - Which charges are official fees and which are service fees?
 
 The issuing authority decides whether to grant a visa. Keep passports, bank records, application references and personal documents out of public GitHub issues and comments.
+
+## How do I plan around a fixed departure?
+
+For a tour starting in Paris, write down the date by which you must be in Paris, including any overnight stay before joining the group. Work backwards with the planner. Include each of these dates in your own copy.
+
+| Milestone | Who can confirm it? | Date or status |
+|---|---|---|
+| Tour joining time and last day to change the booking | Tour organiser | |
+| Current application instructions and appointment process | Relevant authority or its authorised application centre | |
+| Booked appointment, if needed | Appointment confirmation | |
+| Passport needed for another trip | Your own travel calendar | |
+| Last date to amend flights or accommodation | Airline or accommodation provider | |
+
+If two trips are close together, explain that at the first planning call. Ask how a change in appointment timing would affect bookings you have already made.
+
+### Start with the route
+
+> Two of us are flying from Mumbai to join a group in Paris and returning from Zurich. One relative will travel separately. Can you review the routes with us and explain what we need to check before paying the deposit?
+
+[Compare international departure dates](fixed-departure-tours.md)
 
 ---
 

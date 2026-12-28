@@ -1,4 +1,4 @@
-# Multigenerational family holidays
+# Family holidays with grandparents, parents and children
 
 ## How can three generations enjoy the same trip at different speeds?
 
@@ -21,6 +21,22 @@ Pick one activity everyone looks forward to each day. Give the family a clear me
 - [ ] Ask whether adjacent or connecting rooms are guaranteed or only requested.
 - [ ] Check the route from each room to breakfast, the lift and the vehicle.
 - [ ] Agree which optional activities come from the shared budget and which each household pays for.
+
+## A six-night trip with one hotel change
+
+If three generations are travelling together, compare two three-night stays with spending all six nights at one base. Choose two bases when the second stay saves the family from repeating long return drives.
+
+- **Nights 1–3.** Settle in, choose one main attraction everyone can enjoy and allow a quieter afternoon.
+- **Day 4, before the fourth night.** Move after breakfast. Arrange luggage storage or a lunch stop if the next room will be ready later.
+- **Nights 4–6.** Keep one day for separate interests and bring everyone together for the final evening.
+
+### How should we split the cost?
+
+Divide shared vehicle and guide costs using a method the family agrees on. Then list each household's rooms, tickets and optional outings separately. An equal split per person can be misleading if only one family needs an extra room or wants a full-day excursion.
+
+> We have two grandparents, four parents and three children. Could you compare a single hotel with two bases, including one step-free room and a separate afternoon pickup?
+
+[Browse family holiday options](https://www.peopleholidays.in/categories/family) · [Checklist for senior travellers](https://github.com/peopleholidays/india-tour-packages-from-mumbai/blob/main/guides/senior-citizen-holidays.md)
 
 ---
 

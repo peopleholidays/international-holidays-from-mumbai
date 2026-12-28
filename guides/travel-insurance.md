@@ -1,4 +1,4 @@
-# Travel insurance
+# Travel insurance questions for Indian families travelling abroad
 
 ## What should I ask before comparing two travel insurance quotes?
 
@@ -19,6 +19,22 @@ Give both insurers the same itinerary, travel dates, ages and planned activities
 Suppose a flight delay means you miss the first evening of a fixed departure tour. Ask each insurer separately about the missed hotel night and the cost of catching up with the group. Ask what evidence and time limits apply to each expense.
 
 Mark unclear items **awaiting written confirmation**. People Holidays can help organise the trip details for this conversation. The insurer’s policy wording governs coverage. Share personal or medical details privately with the insurer.
+
+## How do we compare a tour that includes insurance with one that excludes it?
+
+Ask for the policy name, dates and documents attached to each quotation. Check each person's name privately when you receive the policy. A family member who joins you from overseas may have a different departure city and return date.
+
+Imagine your group tour runs from 7 to 14 May, but you leave Mumbai on 6 May and stay with relatives until 17 May. Mark all three parts of the journey on one line and ask the insurer to confirm which dates and locations the quoted cover includes.
+
+| Part of your trip | Details to send privately |
+|---|---|
+| Before the group joins | Flight dates, overnight stops and transit airports |
+| Organised itinerary | Tour start and end, destinations and any optional activities |
+| Independent extension | Extra nights, onward journey and arrival home |
+
+### What to send with your enquiry
+
+> Our group package includes insurance for the tour. Please share the policy wording and tell us whom to contact about our earlier flight and the extra nights after the tour.
 
 ---
 

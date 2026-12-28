@@ -1,4 +1,4 @@
-# Solo travel
+# Solo holidays from Mumbai in India and abroad
 
 ## What will the trip cost for one person?
 
@@ -20,6 +20,23 @@ For solo women travellers who prefer a particular room, driver or group arrangem
 ### Compare like for like
 
 Add the room, airport transfers, transport between cities, activities and meals you expect to buy separately. If a group departure includes a transfer only at a specific time, include a separate transfer in the comparison when your flight falls outside that window.
+
+## Can I join a group and still have time on my own?
+
+Look at the evening programme and the first and last transfers. A shared tour can leave plenty of time to explore independently if the hotel is convenient and the meeting times suit you.
+
+| If you want… | Ask the planner… |
+|---|---|
+| A room to yourself | Is the single room confirmed for every hotel night, including any extension? |
+| A free day after the tour | Can the hotel stay be extended, and which airport transfer will still be available? |
+| Company for dinner | Which evenings include a meal with the group? |
+| A later start | Can I join the group after the first visit, and where would we meet? |
+
+### A request for two prices
+
+> I am travelling alone from Mumbai in June. Please compare a private five-night break with a group tour for one person in a single room. Include airport transfers and show any supplement for the entire trip.
+
+Use the same dates if possible. A flight arriving outside the shared transfer window can change which option costs less.
 
 ---
 
