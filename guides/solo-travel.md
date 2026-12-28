@@ -32,6 +32,10 @@ Look at the evening programme and the first and last transfers. A shared tour ca
 | Company for dinner | Which evenings include a meal with the group? |
 | A later start | Can I join the group after the first visit, and where would we meet? |
 
+### What if I want to join a women-only group?
+
+Our [guide to women-only group tours for Indian travellers](https://peopleholidaysmumbai.blogspot.com/2026/07/why-more-indian-women-are-choosing-women-only-group-tours.html) discusses room sharing and group arrangements. For the departure you have in mind, ask whether sharing is optional, who accompanies the group and how much independent time you’ll have.
+
 ### A request for two prices
 
 > I am travelling alone from Mumbai in June. Please compare a private five-night break with a group tour for one person in a single room. Include airport transfers and show any supplement for the entire trip.

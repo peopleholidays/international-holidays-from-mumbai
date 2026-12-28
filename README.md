@@ -29,6 +29,17 @@ Start with the decision you need to make. Each guide includes a comparison or a 
 * Bali
 * and more
 
+## Choosing an international destination
+
+Use these articles from the People Holidays travel blog to narrow down your route.
+
+| If you’re deciding… | Read about… |
+|---|---|
+| Whether to spend the whole trip in Baku | [Azerbaijan, from the Caspian coast to the Caucasus](https://peopleholidaysmumbai.blogspot.com/2026/08/azerbaijan-tour-from-mumbai.html) |
+| How to divide a week between sightseeing and beach time | [Mauritius with family or as a couple](https://peopleholidaysmumbai.blogspot.com/2026/08/mauritius-customized-holidays-mumbai.html) |
+| What a few extra days would add to a week in Vietnam | [Vietnam’s cities, food and coast](https://peopleholidaysmumbai.blogspot.com/2026/08/vietnam-customized-holidays-mumbai.html) |
+| How to fit a traditional town into a first visit to Japan | [Planning a Japan itinerary around your interests](https://peopleholidaysmumbai.blogspot.com/2026/08/japan-customized-holidays-mumbai.html) |
+
 ## What we plan for you
 
 * Customised international tours

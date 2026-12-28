@@ -15,6 +15,8 @@ These are planning examples for a family of four. Choose according to the time y
 
 Check the flight times against the itinerary. A late arrival can turn a hotel night into little more than a place to sleep.
 
+Before adding another stop, ask each person which day they would keep free. Our [family travel article on overpacked itineraries](https://peopleholidaysmumbai.blogspot.com/2026/06/most-families-realize-this-holiday-mistake-only-after-returning-home.html) explains how hotel changes and early starts can eat into time together.
+
 ## Private family trip or guaranteed group departure?
 
 A private itinerary can work well if your children need a midday break or your parents prefer a later start. Ask for one shared morning outing, an optional afternoon visit and a way back to the hotel for anyone who wants to finish early.
