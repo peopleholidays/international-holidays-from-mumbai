@@ -44,6 +44,8 @@ If two trips are close together, explain that at the first planning call. Ask ho
 
 [Compare international departure dates](fixed-departure-tours.md)
 
+[Draft a WhatsApp enquiry to People Holidays](https://wa.me/919324455999?text=Hello%20People%20Holidays%2C%20I%20found%20your%20GitHub%20guide%20on%20visa%20assistance.%20Could%20you%20explain%20what%20help%20you%20offer%20for%20my%20planned%20route%3F) · Include the countries and travel month. Keep passport numbers and documents out of this first message.
+
 ---
 
 [Visa assistance from People Holidays](https://www.peopleholidays.in/services/visa-assistance) · [Travel insurance](travel-insurance.md)

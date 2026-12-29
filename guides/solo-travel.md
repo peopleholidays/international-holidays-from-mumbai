@@ -42,6 +42,8 @@ Our [guide to women-only group tours for Indian travellers](https://peopleholida
 
 Use the same dates if possible. A flight arriving outside the shared transfer window can change which option costs less.
 
+[Draft a WhatsApp enquiry to People Holidays](https://wa.me/919324455999?text=Hello%20People%20Holidays%2C%20I%20found%20your%20GitHub%20guide%20on%20solo%20travel.%20Could%20you%20compare%20a%20private%20itinerary%20with%20a%20group%20departure%20for%20one%20person%3F) · Add the destination, preferred month and room preference.
+
 ---
 
 [Enquire about a customised solo trip](https://www.peopleholidays.in/services/solo-trips) · [Fixed departure tours](fixed-departure-tours.md)

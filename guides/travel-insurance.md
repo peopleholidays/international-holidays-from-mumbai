@@ -36,6 +36,8 @@ Imagine your group tour runs from 7 to 14 May, but you leave Mumbai on 6 May and
 
 > Our group package includes insurance for the tour. Please share the policy wording and tell us whom to contact about our earlier flight and the extra nights after the tour.
 
+[Draft a WhatsApp enquiry to People Holidays](https://wa.me/919324455999?text=Hello%20People%20Holidays%2C%20I%20found%20your%20GitHub%20guide%20on%20travel%20insurance.%20Could%20you%20help%20me%20compare%20the%20insurance%20options%20for%20my%20trip%3F) · Mention the destination and trip length. Leave medical and policy details out of this message.
+
 ---
 
 [Travel insurance assistance](https://www.peopleholidays.in/services/travel-insurance) · [Fixed departure tours](fixed-departure-tours.md)

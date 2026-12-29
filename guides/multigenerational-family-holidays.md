@@ -40,6 +40,8 @@ Divide shared vehicle and guide costs using a method the family agrees on. Then 
 
 [Browse family holiday options](https://www.peopleholidays.in/categories/family) · [Checklist for senior travellers](https://github.com/peopleholidays/india-tour-packages-from-mumbai/blob/main/guides/senior-citizen-holidays.md)
 
+[Draft a WhatsApp enquiry to People Holidays](https://wa.me/919324455999?text=Hello%20People%20Holidays%2C%20I%20found%20your%20GitHub%20guide%20on%20holidays%20with%20grandparents%20and%20children.%20Could%20you%20plan%20a%20family%20trip%20with%20shared%20outings%20and%20flexible%20afternoons%3F) · Add your dates, group size and preferred number of hotel changes.
+
 ---
 
 [Family holiday packages](family-holiday-packages.md)

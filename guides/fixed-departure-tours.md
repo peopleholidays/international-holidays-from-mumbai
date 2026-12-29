@@ -171,4 +171,6 @@ On an eight-day tour beginning in Paris on 7 May, day eight falls on 14 May. Che
 
 Use your own group size and travel dates when you [enquire with People Holidays](https://www.peopleholidays.in/contact-us).
 
+[Draft a WhatsApp enquiry to People Holidays](https://wa.me/919324455999?text=Hello%20People%20Holidays%2C%20I%20found%20your%20GitHub%20guide%20on%202027%20fixed%20departures.%20Could%20you%20check%20the%20available%20dates%2C%20seats%20and%20total%20cost%20for%20a%20group%20tour%3F) · Add the tour name, preferred date and number of seats.
+
 [Family holidays](family-holiday-packages.md) · [Visa assistance](visa-assistance.md) · [All fixed departures in India and abroad](https://www.peopleholidays.in/services/fixed-departures) · [International holidays](../README.md)

@@ -45,4 +45,6 @@ Tell the planner which ingredients to avoid and which meals you need covered. Fo
 
 Replace the example with your own dates, ages and budget. Send the details privately through [People Holidays’ family holiday page](https://www.peopleholidays.in/categories/family).
 
+[Draft a WhatsApp enquiry to People Holidays](https://wa.me/919324455999?text=Hello%20People%20Holidays%2C%20I%20found%20your%20GitHub%20guide%20on%20family%20holidays.%20Could%20you%20suggest%20a%20family%20itinerary%20and%20quote%20the%20total%20for%20our%20group%3F) · Add your dates, group size and preferred destination.
+
 [Travelling with grandparents](multigenerational-family-holidays.md) · [International holidays from Mumbai](../README.md)
