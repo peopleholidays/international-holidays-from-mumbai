@@ -1,5 +1,7 @@
 # Solo holidays from Mumbai in India and abroad
 
+People Holidays plans solo trips by enquiry. For a holiday in India, [compare routes by the days you have](https://github.com/peopleholidays/india-tour-packages-from-mumbai#india-destinations-we-plan). If a Gujarat group itinerary appeals to you, ask which [domestic departures](https://www.peopleholidays.in/categories/fixed-departures/domestic_fixed_departures) have space for one person and whether you can book a room to yourself.
+
 ## What will the trip cost for one person?
 
 Request the total for **one adult in one room**. A tour price based on two people sharing can leave important questions unanswered.
