@@ -16,6 +16,19 @@ Start with the route and who is travelling. Two relatives flying together can ha
 
 If the family leaves Mumbai and a relative joins them in Europe from another country, prepare both flight routes. Check the relevant consulate or immigration authority’s current instructions for each traveller, including any transit requirements. Record the official page and the date checked.
 
+### Where can I check the official visa requirements?
+
+Use the passport and place of residence of each person travelling. For a relative joining from abroad, the application process may differ from the one in Mumbai.
+
+| Journey | Official source | What to check |
+|---|---|---|
+| Paris and Switzerland on one trip | [European Commission guide to Schengen applications](https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/applying-schengen-visa_en) | Use the full itinerary to identify the consulate responsible for the application. |
+| Applying in India when France is responsible | [France-Visas for India](https://www.france-visas.gouv.fr/en/inde) | Check the application steps and appointment arrangements for your location. |
+| Visiting or changing flights in the UK | [UK government visa checker](https://www.gov.uk/check-uk-visa) | Enter your nationality and the purpose of the journey, including transit if relevant. |
+| Entering Singapore | [Singapore Immigration & Checkpoints Authority](https://www.ica.gov.sg/information-and-e-services/entry-and-departure/entering-singapore/visa-guidelines) | Look up your travel document and the instructions for your application. |
+
+For the Paris and Zurich example, write down the nights in each country before deciding where to apply. Recheck the official instructions if you change the route.
+
 ### What to ask People Holidays
 
 - Which parts of the application will the team help organise?
