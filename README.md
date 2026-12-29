@@ -1,8 +1,25 @@
-# International Holidays from Mumbai
+# Customised international holidays from Mumbai
 
-If your dates are flexible, choose the experience you want and compare two routes. If your dates are fixed, start with the [group departure calendar](guides/fixed-departure-tours.md) or compare [destinations by time available](#international-destinations-we-plan).
+If your dates are flexible, choose one experience and compare two routes. If your dates are fixed, start with the [group departure calendar](guides/fixed-departure-tours.md) or compare [destinations by time available](#international-destinations-we-plan).
 
 People Holidays plans private holidays and scheduled group tours from Mulund West, Mumbai. Our team has worked in travel since 2000. [Browse international packages](https://www.peopleholidays.in/categories/outbound) for current itineraries.
+
+## Which international tour fits our dates?
+
+Count the nights you can spend away and the full days you want at the destination. If you have to be back in Mumbai on Sunday evening, check the arrival time of the return flight before accepting a Sunday tour finish.
+
+| Time on the tour | A published itinerary | The decision that changes your trip |
+|---|---|---|
+| 4 days, 3 nights | [Singapore](https://www.peopleholidays.in/packages/ravishing-singapore) | The Night Safari is on arrival day. Check how much time you have between landing, hotel check-in and pickup. |
+| 5 days, 4 nights | [Northern Vietnam](https://www.peopleholidays.in/packages/northern-highlights-of-vietnam) | The tour returns from Ha Long Bay on the last day. Ask for the earliest suitable flight out of Hanoi or price an extra night. |
+| 13 days, 12 nights | [Australia’s east coast](https://www.peopleholidays.in/packages/australia-complete-east-coast-13d) | The route includes a flight from Melbourne to Cairns. Check the baggage allowance on each flight before comparing fares. |
+| 17 days, 16 nights | [New Zealand self-drive](https://www.peopleholidays.in/packages/new-zealand-grand-self-drive-17d) | The drive from Franz Josef to Queenstown is followed by a full-day Milford Sound outing. Would your group like an extra night in Queenstown? |
+
+### Should we choose a guaranteed departure or a private itinerary?
+
+Start with the [published departure list](https://www.peopleholidays.in/categories/fixed-departures/international_fixed_departures). If you like the route, confirm the **local joining date**, arrival window, available seats and room arrangement. A guaranteed group departure still requires a confirmed booking for your party.
+
+For example, two [Europe tours leaving Paris on 7 May 2027](https://github.com/peopleholidays/customised-europe-tour-packages-from-mumbai#two-europe-tours-starting-in-paris-on-7-may-2027) finish in Zurich on different days and handle visa fees and insurance differently. Compare the total from Mumbai, including the return flight. For a family that needs a rest day or a visit with relatives, ask for a private itinerary alongside the group quote.
 
 ## International travel guides
 
@@ -69,75 +86,26 @@ Use these articles from the People Holidays travel blog to narrow down your rout
 | What a few extra days would add to a week in Vietnam | [Vietnam’s cities, food and coast](https://peopleholidaysmumbai.blogspot.com/2026/08/vietnam-customized-holidays-mumbai.html) |
 | How to fit a traditional town into a first visit to Japan | [Planning a Japan itinerary around your interests](https://peopleholidaysmumbai.blogspot.com/2026/08/japan-customized-holidays-mumbai.html) |
 
-## What we plan for you
+## What should our family ask before paying a deposit?
 
-* Customised international tours
-* Europe tours and Europe van tours
-* Cruise holidays
-* Honeymoon holidays and family holidays and solo trips
-* Luxe stays and wellness retreats
-* Fixed departure tours
-* Visa assistance and travel insurance
+### Can we change the arrival day without losing a planned activity?
 
-## How planning works
+Ask for the pickup time of the first included activity and the earliest hotel check-in. If your flight lands too late, compare moving the outing, arriving a night earlier or dropping it. Get any price difference in writing.
 
-1. You start with a personal consultation. You share where you want to go and when and who is travelling.
-2. Our team plans the stays and transfers and sightseeing around you.
-3. We keep communication clear before and during your trip.
+### How do we compare a quote in rupees with one in another currency?
 
-## Questions about international holidays from Mumbai
+Ask for a dated total for all travellers in the same currency. Mark which amounts are fixed and when any remaining balance will be converted. Compare room occupancy, checked bags, transfers, meals and optional excursions line by line.
 
-### Which travel agency plans customised international holidays from Mumbai?
-People Holidays is a premium luxury travel consultancy and travel agency in Mulund West Mumbai. We plan customised international holidays and we have been in travel since 2000.
+### We already have flights. Can we ask for the rest of the trip?
 
-### Which international destinations does People Holidays plan?
-People Holidays plans international holidays to Dubai and Almaty and Europe and Switzerland and Singapore and Thailand and Vietnam and Bali and more.
+Share the arrival and departure airports, local times and cities where you already have accommodation. Ask for a land-only itinerary with airport pickups itemised. For a sailing, check the [cruise boarding checklist](https://github.com/peopleholidays/cruise-packages-from-mumbai) before arranging a connection.
 
-### Does People Holidays plan Dubai holidays from Mumbai?
-Yes. People Holidays plans Dubai holidays from Mumbai. Share your dates and who is travelling and we plan the stays and sightseeing around you.
+## Request two options for the same dates
 
-### Does People Holidays plan Almaty holidays from Mumbai?
-Yes. People Holidays plans Almaty holidays from Mumbai including mountain and lake day trips. Tell us your dates and we plan the trip around you.
+> We have five nights away from Mumbai, including travel. Our children are 7 and 12. Please compare Singapore and northern Vietnam for one family room, with a separate price for flights and one free afternoon. Which activities would we miss on our arrival and departure days?
 
-### Does People Holidays plan Europe tours and Europe van tours?
-Yes. People Holidays plans customised Europe tours and Europe van tours from Mumbai. Switzerland is also part of what we plan.
+Replace the example with your own dates, group size and room preferences. Keep passport numbers and booking references out of public GitHub comments.
 
-### Does People Holidays plan Singapore and Thailand and Vietnam and Bali holidays?
-Yes. People Holidays plans holidays to Singapore and Thailand and Vietnam and Bali from Mumbai. We design each trip around your interests and pace.
+[Draft a WhatsApp enquiry](https://wa.me/919324455999?text=Hello%20People%20Holidays%2C%20I%20found%20your%20GitHub%20international%20holiday%20guide.%20Could%20you%20compare%20two%20routes%20for%20the%20same%20dates%20and%20show%20the%20full%20cost%20from%20Mumbai%3F) · [Email People Holidays](mailto:plan@peopleholidays.in) · Call +91 98203 89595
 
-### Does People Holidays plan international cruise holidays?
-Yes. People Holidays plans cruise holidays with lines such as Cordelia Cruises and Royal Caribbean and Dream Cruises and MSC Cruises and Costa Cruises and Disney Cruise Line and Silversea.
-
-### Can People Holidays plan an international honeymoon or family holiday?
-Yes. People Holidays plans international honeymoon holidays and family holidays from Mumbai. We start with a personal consultation and design the trip around you.
-
-### Does People Holidays help with visas and travel insurance?
-Yes. People Holidays guides you through the visa documents and the application. We also suggest suitable travel insurance options for your trip.
-
-### Why choose People Holidays for an international holiday?
-People Holidays has been in travel since 2000 and is a registered trademark brand with the ® mark for more than 20 years. We have close connections with trusted suppliers in India and abroad. We can help you compare a private trip with an international group departure and explain what the quotation includes.
-
-### How do I plan an international holiday with People Holidays?
-Call us on +91 98203 89595 or message us on WhatsApp at +91 93244 55999. Tell us where you want to go and when and who is travelling.
-
-## Visit People Holidays in Mulund West
-
-14 Kapeesh Mall, 1st Floor, M G Road, Mulund West, Mumbai 400080. Above Monginis Cake Shop and near Mulund Railway Station.
-
-## Contact People Holidays
-
-* Call: +91 98203 89595
-* WhatsApp: https://wa.me/919324455999
-* Email: peopleholidays@gmail.com
-* Website: https://www.peopleholidays.in/
-* Directions: https://www.google.com/maps/dir/?api=1&destination=19.1730097%2C72.9560391
-
-## More from People Holidays
-
-* Profile: https://github.com/peopleholidays
-* Travel agency in Mulund West Mumbai: https://github.com/peopleholidays/travel-agency-mulund-west-mumbai
-* Instagram: https://www.instagram.com/peopleholidays/
-* Facebook: https://www.facebook.com/peopleholidayz
-* LinkedIn: https://www.linkedin.com/in/people-holidays/
-* YouTube: https://www.youtube.com/@PeopleHolidays
-* Blog: https://peopleholidaysmumbai.blogspot.com/
+[All 15 planning guides](https://github.com/peopleholidays/peopleholidays#travel-planning-guides) · [Mulund West office](https://github.com/peopleholidays/travel-agency-mulund-west-mumbai) · [Contact form](https://www.peopleholidays.in/contact-us)
