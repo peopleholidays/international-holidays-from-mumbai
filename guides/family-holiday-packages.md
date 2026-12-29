@@ -17,6 +17,30 @@ Check the flight times against the itinerary. A late arrival can turn a hotel ni
 
 Before adding another stop, ask each person which day they would keep free. Our [family travel article on overpacked itineraries](https://peopleholidaysmumbai.blogspot.com/2026/06/most-families-realize-this-holiday-mistake-only-after-returning-home.html) explains how hotel changes and early starts can eat into time together.
 
+## Seven nights with children
+
+**Can we see Kerala and change hotels only once?** Yes. For two adults and two children who want the hills and backwaters, consider going straight to Munnar after an early arrival in Kochi. A late landing may make a first night in Kochi more comfortable.
+
+| Seven-night example | Where you sleep | Hotel changes | Full days without changing hotels |
+|---|---|---:|---:|
+| Hills and backwaters | 4 nights in Munnar, 3 in Kumarakom | 1, on day 5 | 5 |
+| City, hills and backwaters | 2 nights in Kochi, 3 in Munnar, 2 in Kumarakom | 2, on days 3 and 6 | 4 |
+
+Both examples assume a flight into Kochi on day 1 and a flight home from Kochi on day 8. The first has three main transfers, including both airport journeys. The second has four. Local outings are extra. The first option gives you another uninterrupted day, but it puts the drive into the hills immediately after your flight.
+
+For the two-hotel route, leave day 2 free after the journey. Ask for the expected time from landing to check-in, including lunch and a break for the children. On day 8, check the pickup time from Kumarakom against your flight before committing to an early departure.
+
+### Checklist for two comparable family quotes
+
+- [ ] Travel month, earliest departure and latest return before school reopens
+- [ ] Number of adults and each child's age on the trip
+- [ ] One family room or two rooms, with bed sizes and any extra bed charges
+- [ ] Longest travel day, including airport waits and meal stops
+- [ ] One rest day and the one outing the children most want to keep
+- [ ] Total budget in rupees for everyone, including flights, transport, meals and tickets
+
+[Compare other India routes](https://github.com/peopleholidays/india-tour-packages-from-mumbai#india-destinations-we-plan)
+
 ## Private family trip or guaranteed group departure?
 
 A private itinerary can work well if your children need a midday break or your parents prefer a later start. Ask for one shared morning outing, an optional afternoon visit and a way back to the hotel for anyone who wants to finish early.
